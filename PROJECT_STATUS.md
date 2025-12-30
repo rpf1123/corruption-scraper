@@ -97,3 +97,33 @@ npx drizzle-kit push
 
 ## 5. Next Immediate Action
 For now, you can continue to demo and refine the **UI** using the mock data currently hardcoded in the components. You do not need API keys to work on the frontend design (`page.tsx`, `components/`, etc.).
+
+---
+
+## 6. Development Setup Guide (For Collaborators)
+
+If you are downloading this code from GitHub to work on it, follow these steps:
+
+### 1. Requirements
+- Node.js 18+ installed.
+- Python 3.9+ (if working on the scraper).
+
+### 2. Setup
+Clone the repository and install dependencies:
+
+```bash
+git clone https://github.com/YourUsername/corruption-scraper.git
+cd corruption-scraper
+npm install
+```
+
+### 3. Running Locally
+Start the development server:
+
+```bash
+npm run dev
+```
+Open [http://localhost:3000](http://localhost:3000) to see the app.
+
+### 4. Environment Variables
+The project uses `.env.local` for secret keys. Ask the project owner for the keys, or create your own file based on `Step 2` in the "Roadmap to Launch" section above.
